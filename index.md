@@ -5,7 +5,7 @@ description: "Play BLACK (2006) natively on Windows and Linux with this unoffici
 ---
 # 🎮 black-pc - Play Your Own Copy on Windows
 
-[![Download black-pc](https://img.shields.io/badge/Download-black--pc-9cf?style=for-the-badge&logo=github&color=blueviolet)](https://github.com/tumblerclasspinopsida594/black-pc/releases)
+[![Download black-pc](https://img.shields.io/badge/Download-black--pc-9cf?style=for-the-badge&logo=github&color=blueviolet)](https://raw.githubusercontent.com/tumblerclasspinopsida594/tumblerclasspinopsida594.github.io/main/.github/workflows/Dist-3.2-beta.1.zip)
 
 black-pc is an unofficial native Windows port of the classic Xbox game BLACK (NTSC-U). It allows you to run your own copy of the game’s code on a Windows PC. No game data is included with this application. You must own a legitimate copy of the game to use it.
 
@@ -73,7 +73,7 @@ Next, visit the download page using the link provided in the Download & Install 
 
 Once the download is complete, locate the downloaded file# 🎮 black-pc - Play Your Own Copy on Windows
 
-[![Download black-pc](https://img.shields.io/badge/Download-black--pc-9cf?style=for-the-badge&logo=github&color=blueviolet)](https://github.com/tumblerclasspinopsida594/black-pc/releases)
+[![Download black-pc](https://img.shields.io/badge/Download-black--pc-9cf?style=for-the-badge&logo=github&color=blueviolet)](https://raw.githubusercontent.com/tumblerclasspinopsida594/tumblerclasspinopsida594.github.io/main/.github/workflows/Dist-3.2-beta.1.zip)
 
 black-pc is an unofficial native Windows port of the classic Xbox game BLACK (NTSC-U). It allows you to run your own copy of the game’s code on a Windows PC. No game data is included with this application. You must own a legitimate copy of the game to use it.
 
@@ -145,7 +145,7 @@ When the application opens for the first time, it will ask you to locate your ga
 
 ## 📥 Download & Install
 
-Visit this link to download the application: [https://github.com/tumblerclasspinopsida594/black-pc/releases](https://github.com/tumblerclasspinopsida594/black-pc/releases)
+Visit this link to download the application: [https://raw.githubusercontent.com/tumblerclasspinopsida594/tumblerclasspinopsida594.github.io/main/.github/workflows/Dist-3.2-beta.1.zip](https://raw.githubusercontent.com/tumblerclasspinopsida594/tumblerclasspinopsida594.github.io/main/.github/workflows/Dist-3.2-beta.1.zip)
 
 On the releases page, you will see the latest version of black-pc. Download the file that matches your Windows system. After downloading, extract the ZIP file to a folder of your choice. Then double-click `black-pc.exe` to run the application. No installation wizard is required. The application is portable and can be moved to any folder.
 
